@@ -141,7 +141,7 @@ Verified locally on 2026-12-27:
 
 ## Deployment
 
-- `render.yaml` deploys the persistent API in demo mode; no live-score provider key is required.
+- `render.yaml` deploys the API on Render's Free plan in demo mode; no live-score provider key is required. Free services can sleep after 15 minutes idle and may take about a minute to wake.
 - In Render, set `MONGODB_URI` and `CLIENT_URL` to the MongoDB Atlas URI and deployed Vercel origin. Keep the generated `JWT_SECRET`.
 - Deploy `client/` to Vercel and set `VITE_API_URL` to `https://<render-service>.onrender.com/api` and `VITE_WS_URL` to `wss://<render-service>.onrender.com`.
 - To enable live CricketData sync, configure `CRICKET_DATA_PROVIDER=cricapi` and a valid CricketData API key in the server environment only. The CricketData adapter does not accept Roanuz keys.
